@@ -104,7 +104,7 @@ git init
 
 ```bash
 rsync -a --exclude .git --exclude .idea --exclude .DS_Store --exclude /README.md --exclude /SETUP.md \
-  ~/WorkSpace/nestjs/nestjs-starter-typeorm-nuxt/ ./
+  ~/WorkSpace/boilerplates/nestjs/nestjs-starter-typeorm-nuxt/ ./
 ```
 
 Команда добавит новые файлы и заменит четыре файла, созданных Nest: `src/main.ts`, `src/app.module.ts`, `tsconfig.json` и `.gitignore`, и два, созданных Nuxt: `nuxt.config.ts` и `app/app.vue`. Копируйте сразу после шага 1, пока своего кода в проекте нет.
@@ -629,7 +629,7 @@ E2e-тесты работают с базой разработки. Если т�
 Проверить, что `api/` не разошлась с исходной заготовкой:
 
 ```bash
-diff -r ~/WorkSpace/nestjs/nestjs-starter-typeorm ~/WorkSpace/nestjs/nestjs-starter-typeorm-nuxt/api
+diff -r ~/WorkSpace/boilerplates/nestjs/nestjs-starter-typeorm ~/WorkSpace/boilerplates/nestjs/nestjs-starter-typeorm-nuxt/api
 ```
 
 В ответе должны быть только строки `Only in ...` про файлы корня: compose-файлы, `Makefile`, `.env*` и документацию. Если правили исходную заготовку, скопируйте изменённые файлы в `api/`.
